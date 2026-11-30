@@ -1,6 +1,6 @@
 # NazzGab Bikes Project
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://ominous-winner-jjjr659jvj74hxg9.github.dev/)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://ominous-giggle-4jjq476jp57qh5jrq.github.dev/)
 
 ### Open the shop
 
@@ -118,7 +118,7 @@ To swap a photo, open `app.js`, find `PHOTO_PLAN`, and put a different Commons f
 
 The repository includes a `Dockerfile` and `render.yaml` so a free host can run the real shop (Node API plus compiled GnuCOBOL) at a permanent web address:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https:github.com/nazarreaGAB/Nazzgab-bikes-)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https:github.com/nazarreaGAB/NazzGab-Bikes)
 
 A free instance sleeps after about 15 minutes without visitors and takes about a minute to wake up, and the in-memory stock resets when it sleeps.
 
