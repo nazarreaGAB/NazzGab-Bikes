@@ -7,7 +7,7 @@
 There are two ways to open NazzGab Bikes in your browser:
 
 * **[Full shop (runs on Render)](https://nazzgab-bikes.onrender.com)**: opens the real bike shop directly in your browser. The Node.js API and the compiled COBOL program run on Render, so prices, discounts, VAT, shipping and checkout are all calculated by COBOL. The free host sleeps when nobody is using it, so the first load can take about a minute.
-* **[Preview mode only (GitHub Pages)](https://nazarreagab.github.io/Nazzgab-bikes-/)**: opens the shop instantly, but only as a preview. You can browse products and fill a basket, but checkout is disabled, because GitHub Pages cannot run Node or COBOL.
+* **[Preview mode only (GitHub Pages)](https://nazarreagab.github.io/NazzGab-Bikes/)**: opens the shop instantly, but only as a preview. You can browse products and fill a basket, but checkout is disabled, because GitHub Pages cannot run Node or COBOL.
 
 You can also run the full shop yourself in a Codespace with `npm start` (see Start Here below).
 
