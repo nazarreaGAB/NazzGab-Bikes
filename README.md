@@ -1,17 +1,15 @@
 # NazzGab Bikes Project
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/nazarreaGAB/spokes-and-co?quickstart=1)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://ominous-winner-jjjr659jvj74hxg9.github.dev/)
 
 ### Open the shop
 
-- **[Browser shop preview](https://nazarreagab.github.io/spokes-and-co/)** opens the bike shop directly in your browser (GitHub Pages). It is a labeled preview with checkout disabled, because GitHub Pages cannot run Node or COBOL.
-- **Full shop with the real COBOL checkout:** use the Codespace steps below. The server now starts by itself whenever the Codespace starts, so port 4173 is ready when you reopen it.
+There are two ways to open NazzGab Bikes in your browser:
 
-The working shop project follows this path:
+* **[Full shop (runs on Render)](https://nazzgab-bikes.onrender.com)**: opens the real bike shop directly in your browser. The Node.js API and the compiled COBOL program run on Render, so prices, discounts, VAT, shipping and checkout are all calculated by COBOL. The free host sleeps when nobody is using it, so the first load can take about a minute.
+* **[Preview mode only (GitHub Pages)](https://nazarreagab.github.io/Nazzgab-bikes-/)**: opens the shop instantly, but only as a preview. You can browse products and fill a basket, but checkout is disabled, because GitHub Pages cannot run Node or COBOL.
 
-**Browser UI → Node.js API → compiled GnuCOBOL checkout**
-
-This is a demo only. It has no payment processing, customer accounts, or personal data. Inventory is held in the running Node process and resets when the server restarts.
+You can also run the full shop yourself in a Codespace with `npm start` (see Start Here below).
 
 ## Start Here
 
@@ -31,8 +29,6 @@ Do these steps in order:
 4. Wait for setup to finish. It installs Node.js and GnuCOBOL and compiles the COBOL program automatically.
 5. In the Codespaces terminal, type `npm start` and press Enter.
 6. Open port **4173** when Codespaces offers it, or select port 4173 in the **Ports** tab.
-
-The [browser shop preview](https://nazarreagab.github.io/spokes-and-co/) is optional. GitHub Pages cannot run the Node API or COBOL, so use your Codespace for the real checkout.
 
 If the site stops loading after you close and reopen the Codespace, wait a few seconds (the server restarts automatically), or type `npm start` again. To let other people open port 4173, right-click it in the **Ports** tab and choose **Port Visibility → Public**.
 
@@ -122,7 +118,7 @@ To swap a photo, open `app.js`, find `PHOTO_PLAN`, and put a different Commons f
 
 The repository includes a `Dockerfile` and `render.yaml` so a free host can run the real shop (Node API plus compiled GnuCOBOL) at a permanent web address:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/nazarreaGAB/spokes-and-co)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https:github.com/nazarreaGAB/Nazzgab-bikes-)
 
 A free instance sleeps after about 15 minutes without visitors and takes about a minute to wake up, and the in-memory stock resets when it sleeps.
 
@@ -138,3 +134,4 @@ The default `main` branch is the working app.
 - Optional hosting: `Dockerfile`, `render.yaml`
 - GitHub Pages preview: `.nojekyll` (serves the repository root)
 - Study guide that explains every button and function: [HOW-IT-WORKS.md](HOW-IT-WORKS.md)
+
