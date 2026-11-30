@@ -1,0 +1,4 @@
+node_modules/
+# compiled COBOL program (rebuilt automatically by npm start)
+backend/shop
+backend/shop.exe
